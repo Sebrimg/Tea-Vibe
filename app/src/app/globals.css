@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #FAF7F2;
+  --bg-warm: #F5EDD8;
+  --brown-dark: #2D1A0E;
+  --brown-mid: #6B4226;
+  --brown-light: #8B5E3C;
+  --green-dark: #2D5016;
+  --green-mid: #4A7856;
+  --green-light: #7A9E7E;
+  --gold: #D4A853;
+  --gold-dark: #C4922A;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--brown-dark);
+  font-family: 'Georgia', 'Times New Roman', serif;
+  margin: 0;
+  padding: 0;
+}
+
+.font-sans {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+.gradient-hero {
+  background: linear-gradient(135deg, #2D1A0E 0%, #4A2E1A 30%, #2D5016 70%, #1A3A0E 100%);
+}
+
+.gradient-card {
+  background: linear-gradient(180deg, transparent 0%, rgba(45, 26, 14, 0.7) 100%);
+}
+
+.gradient-gold {
+  background: linear-gradient(135deg, #D4A853, #C4922A);
+}
+
+.shimmer {
+  background: linear-gradient(90deg, #F5EDD8 25%, #FAF7F2 50%, #F5EDD8 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
